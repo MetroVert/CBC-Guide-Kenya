@@ -14,6 +14,13 @@
   box-shadow: none;
 }
 
+.topic-meta {
+  margin-top: 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: hsl(var(--muted-foreground));
+}
+
 .topic-badge {
   display: inline-block;
   margin-top: 0.5rem;

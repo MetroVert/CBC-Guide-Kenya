@@ -4,6 +4,10 @@ import type { ColorKey } from "../lib/subjectTheme";
 export interface SubjectTopic {
   title: string;
   description: string;
+  /** Curriculum strand the topic belongs to, e.g. "Numbers" */
+  strand?: string;
+  /** Suggested number of lessons in the official design */
+  lessons?: number;
 }
 
 export interface SubjectResourceItem {
