@@ -1,25 +1,26 @@
 import type { InteractiveLearningModule } from "../../types/subject";
-import { cubesAndCubeRootsModule } from "./mathCubesTopic";
+import { integersModule } from "./mathTopicIntegers";
 
 export interface TopicPageEntry {
   /** Subject slug, e.g. "mathematics" */
   subject: string;
   subjectName: string;
-  /** Last part of the address, e.g. "cubes-and-cube-roots" */
+  /** Last part of the address, e.g. "integers" */
   slug: string;
   /** Must match the topic card title on the subject page exactly */
   topicTitle: string;
   module: InteractiveLearningModule;
 }
 
-// Add one entry here for every finished topic. Order = Previous/Next order.
+// Add one entry here for every finished topic. Order = Previous/Next order,
+// so keep it in the same order as the topic cards on the subject page.
 export const topicPages: TopicPageEntry[] = [
   {
     subject: "mathematics",
     subjectName: "Mathematics",
-    slug: "cubes-and-cube-roots",
-    topicTitle: "Cubes and Cube Roots",
-    module: cubesAndCubeRootsModule,
+    slug: "integers",
+    topicTitle: "Integers",
+    module: integersModule,
   },
 ];
 

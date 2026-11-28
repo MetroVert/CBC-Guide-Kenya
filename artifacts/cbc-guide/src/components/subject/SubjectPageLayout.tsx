@@ -312,6 +312,18 @@ export default function SubjectPageLayout({
                   <div>
                     <div className="topic-title">{topic.title}</div>
                     <p className="topic-desc">{topic.description}</p>
+                    {(topic.strand || topic.lessons) && (
+                      <div className="topic-meta">
+                        {[
+                          topic.strand,
+                          topic.lessons
+                            ? `${topic.lessons} suggested lessons`
+                            : null,
+                        ]
+                          .filter(Boolean)
+                          .join(" · ")}
+                      </div>
+                    )}
                     <span
                       className={
                         page
@@ -350,27 +362,33 @@ export default function SubjectPageLayout({
         />
       ) : (
         <>
-          <ResourceSection
-            id="notes"
-            title="Notes"
-            iconKey="notes"
-            items={content.notes}
-            colorKey={content.colorKey}
-          />
-          <ResourceSection
-            id="practice-questions"
-            title="Practice Questions"
-            iconKey="practice"
-            items={content.practiceSets}
-            colorKey={content.colorKey}
-          />
-          <ResourceSection
-            id="quizzes"
-            title="Quizzes"
-            iconKey="quizzes"
-            items={content.quizzes}
-            colorKey={content.colorKey}
-          />
+          {hasReadyItems(content.notes) && (
+            <ResourceSection
+              id="notes"
+              title="Notes"
+              iconKey="notes"
+              items={content.notes}
+              colorKey={content.colorKey}
+            />
+          )}
+          {hasReadyItems(content.practiceSets) && (
+            <ResourceSection
+              id="practice-questions"
+              title="Practice Questions"
+              iconKey="practice"
+              items={content.practiceSets}
+              colorKey={content.colorKey}
+            />
+          )}
+          {hasReadyItems(content.quizzes) && (
+            <ResourceSection
+              id="quizzes"
+              title="Quizzes"
+              iconKey="quizzes"
+              items={content.quizzes}
+              colorKey={content.colorKey}
+            />
+          )}
         </>
       )}
       {hasReadyItems(content.downloads) && (
