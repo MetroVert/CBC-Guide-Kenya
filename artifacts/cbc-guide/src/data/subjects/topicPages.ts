@@ -1,6 +1,8 @@
 import type { InteractiveLearningModule } from "../../types/subject";
 import { integersModule } from "./mathTopicIntegers";
 import { fractionsModule } from "./mathTopicFractions";
+import { decimalsModule } from "./mathTopicDecimals";
+import { squaresAndSquareRootsModule } from "./mathTopicSquaresAndSquareRoots";
 
 export interface TopicPageEntry {
   /** Subject slug, e.g. "mathematics" */
@@ -29,6 +31,20 @@ export const topicPages: TopicPageEntry[] = [
     slug: "fractions",
     topicTitle: "Fractions",
     module: fractionsModule,
+  },
+  {
+    subject: "mathematics",
+    subjectName: "Mathematics",
+    slug: "decimals",
+    topicTitle: "Decimals",
+    module: decimalsModule,
+  },
+  {
+    subject: "mathematics",
+    subjectName: "Mathematics",
+    slug: "squares-and-square-roots",
+    topicTitle: "Squares and Square Roots",
+    module: squaresAndSquareRootsModule,
   },
 ];
 
