@@ -1,5 +1,6 @@
 import type { InteractiveLearningModule } from "../../types/subject";
 import { integersModule } from "./mathTopicIntegers";
+import { fractionsModule } from "./mathTopicFractions";
 
 export interface TopicPageEntry {
   /** Subject slug, e.g. "mathematics" */
@@ -21,6 +22,13 @@ export const topicPages: TopicPageEntry[] = [
     slug: "integers",
     topicTitle: "Integers",
     module: integersModule,
+  },
+  {
+    subject: "mathematics",
+    subjectName: "Mathematics",
+    slug: "fractions",
+    topicTitle: "Fractions",
+    module: fractionsModule,
   },
 ];
 
