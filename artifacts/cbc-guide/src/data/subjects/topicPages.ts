@@ -3,6 +3,10 @@ import { integersModule } from "./mathTopicIntegers";
 import { fractionsModule } from "./mathTopicFractions";
 import { decimalsModule } from "./mathTopicDecimals";
 import { squaresAndSquareRootsModule } from "./mathTopicSquaresAndSquareRoots";
+import { ratesRatioProportionsPercentagesModule } from "./mathTopicRatesRatioProportionsPercentages";
+import { algebraicExpressionsModule } from "./mathTopicAlgebraicExpressions";
+import { linearEquationsModule } from "./mathTopicLinearEquations";
+import { circlesModule } from "./mathTopicCircles";
 
 export interface TopicPageEntry {
   /** Subject slug, e.g. "mathematics" */
@@ -45,6 +49,34 @@ export const topicPages: TopicPageEntry[] = [
     slug: "squares-and-square-roots",
     topicTitle: "Squares and Square Roots",
     module: squaresAndSquareRootsModule,
+  },
+  {
+    subject: "mathematics",
+    subjectName: "Mathematics",
+    slug: "rates-ratio-proportions-and-percentages",
+    topicTitle: "Rates, Ratio, Proportions and Percentages",
+    module: ratesRatioProportionsPercentagesModule,
+  },
+  {
+    subject: "mathematics",
+    subjectName: "Mathematics",
+    slug: "algebraic-expressions",
+    topicTitle: "Algebraic Expressions",
+    module: algebraicExpressionsModule,
+  },
+  {
+    subject: "mathematics",
+    subjectName: "Mathematics",
+    slug: "linear-equations",
+    topicTitle: "Linear Equations",
+    module: linearEquationsModule,
+  },
+  {
+    subject: "mathematics",
+    subjectName: "Mathematics",
+    slug: "circles",
+    topicTitle: "Circles",
+    module: circlesModule,
   },
 ];
 
