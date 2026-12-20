@@ -94,6 +94,16 @@ export default function InteractiveLearningModule({
                 {section.paragraphs.map((paragraph, paragraphIndex) => (
                   <p key={`${paragraphIndex}-${paragraph}`}>{paragraph}</p>
                 ))}
+                {section.figure && (
+                  <figure className="clm-figure">
+                    <div
+                      className="clm-figure-art"
+                      role="img"
+                      aria-label={section.figure.alt}
+                      dangerouslySetInnerHTML={{ __html: section.figure.svg }}
+                    />
+                  </figure>
+                )}
                 {section.examples?.map((example, exampleIndex) => (
                   <div
                     className="clm-example"
@@ -101,6 +111,16 @@ export default function InteractiveLearningModule({
                   >
                     <div className="clm-example-label">Worked example</div>
                     <p className="clm-example-prompt">{example.prompt}</p>
+                    {example.figure && (
+                      <figure className="clm-figure">
+                        <div
+                          className="clm-figure-art"
+                          role="img"
+                          aria-label={example.figure.alt}
+                          dangerouslySetInnerHTML={{ __html: example.figure.svg }}
+                        />
+                      </figure>
+                    )}
                     <ol className="clm-example-steps">
                       {example.steps.map((step, stepIndex) => (
                         <li key={`${stepIndex}-${step}`}>

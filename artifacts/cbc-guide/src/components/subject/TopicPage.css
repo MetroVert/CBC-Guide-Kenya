@@ -57,3 +57,26 @@
 .topic-nav .topic-nav-link {
   margin-top: 0;
 }
+
+/* Diagrams inside lessons */
+.clm-figure {
+  margin: 1rem 0 1.25rem;
+  text-align: center;
+}
+
+.clm-figure-art {
+  display: inline-block;
+  max-width: 100%;
+  padding: 0.75rem;
+  background: #ffffff;
+  border: 1px solid hsl(var(--border));
+  border-radius: 12px;
+}
+
+.clm-figure-art svg {
+  display: block;
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+  margin: 0 auto;
+}
