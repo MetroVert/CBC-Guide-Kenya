@@ -7,6 +7,7 @@ import { ratesRatioProportionsPercentagesModule } from "./mathTopicRatesRatioPro
 import { algebraicExpressionsModule } from "./mathTopicAlgebraicExpressions";
 import { linearEquationsModule } from "./mathTopicLinearEquations";
 import { circlesModule } from "./mathTopicCircles";
+import { areaModule } from "./mathTopicArea";
 
 export interface TopicPageEntry {
   /** Subject slug, e.g. "mathematics" */
@@ -77,6 +78,13 @@ export const topicPages: TopicPageEntry[] = [
     slug: "circles",
     topicTitle: "Circles",
     module: circlesModule,
+  },
+  {
+    subject: "mathematics",
+    subjectName: "Mathematics",
+    slug: "area",
+    topicTitle: "Area",
+    module: areaModule,
   },
 ];
 

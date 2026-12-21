@@ -21,13 +21,22 @@ export interface SubjectFAQ {
   answer: string;
 }
 
+/** A diagram stored as SVG text. Written by us, never taken from user input. */
+export interface LessonFigure {
+  svg: string;
+  /** Short description of the diagram for screen readers */
+  alt: string;
+}
+
 export interface LessonSection {
   heading: string;
   paragraphs: string[];
+  figure?: LessonFigure;
   examples?: {
     prompt: string;
     steps: string[];
     answer: string;
+    figure?: LessonFigure;
   }[];
 }
 
