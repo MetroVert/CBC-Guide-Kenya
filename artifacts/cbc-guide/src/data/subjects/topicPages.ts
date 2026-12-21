@@ -8,6 +8,7 @@ import { algebraicExpressionsModule } from "./mathTopicAlgebraicExpressions";
 import { linearEquationsModule } from "./mathTopicLinearEquations";
 import { circlesModule } from "./mathTopicCircles";
 import { areaModule } from "./mathTopicArea";
+import { moneyModule } from "./mathTopicMoney";
 
 export interface TopicPageEntry {
   /** Subject slug, e.g. "mathematics" */
@@ -85,6 +86,13 @@ export const topicPages: TopicPageEntry[] = [
     slug: "area",
     topicTitle: "Area",
     module: areaModule,
+  },
+  {
+    subject: "mathematics",
+    subjectName: "Mathematics",
+    slug: "money",
+    topicTitle: "Money",
+    module: moneyModule,
   },
 ];
 
