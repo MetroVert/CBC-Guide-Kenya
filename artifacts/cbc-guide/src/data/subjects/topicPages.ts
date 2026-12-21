@@ -9,6 +9,7 @@ import { linearEquationsModule } from "./mathTopicLinearEquations";
 import { circlesModule } from "./mathTopicCircles";
 import { areaModule } from "./mathTopicArea";
 import { moneyModule } from "./mathTopicMoney";
+import { geometricalConstructionsModule } from "./mathTopicGeometricalConstructions";
 
 export interface TopicPageEntry {
   /** Subject slug, e.g. "mathematics" */
@@ -93,6 +94,13 @@ export const topicPages: TopicPageEntry[] = [
     slug: "money",
     topicTitle: "Money",
     module: moneyModule,
+  },
+  {
+    subject: "mathematics",
+    subjectName: "Mathematics",
+    slug: "geometrical-constructions",
+    topicTitle: "Geometrical Constructions",
+    module: geometricalConstructionsModule,
   },
 ];
 
