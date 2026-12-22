@@ -10,6 +10,8 @@ import { circlesModule } from "./mathTopicCircles";
 import { areaModule } from "./mathTopicArea";
 import { moneyModule } from "./mathTopicMoney";
 import { geometricalConstructionsModule } from "./mathTopicGeometricalConstructions";
+import { coordinatesAndGraphsModule } from "./mathTopicCoordinatesAndGraphs";
+import { scaleDrawingModule } from "./mathTopicScaleDrawing";
 
 export interface TopicPageEntry {
   /** Subject slug, e.g. "mathematics" */
@@ -101,6 +103,20 @@ export const topicPages: TopicPageEntry[] = [
     slug: "geometrical-constructions",
     topicTitle: "Geometrical Constructions",
     module: geometricalConstructionsModule,
+  },
+  {
+    subject: "mathematics",
+    subjectName: "Mathematics",
+    slug: "coordinates-and-graphs",
+    topicTitle: "Coordinates and Graphs",
+    module: coordinatesAndGraphsModule,
+  },
+  {
+    subject: "mathematics",
+    subjectName: "Mathematics",
+    slug: "scale-drawing",
+    topicTitle: "Scale Drawing",
+    module: scaleDrawingModule,
   },
 ];
 
