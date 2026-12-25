@@ -12,6 +12,7 @@ import { moneyModule } from "./mathTopicMoney";
 import { geometricalConstructionsModule } from "./mathTopicGeometricalConstructions";
 import { coordinatesAndGraphsModule } from "./mathTopicCoordinatesAndGraphs";
 import { scaleDrawingModule } from "./mathTopicScaleDrawing";
+import { commonSolidsModule } from "./mathTopicCommonSolids";
 
 export interface TopicPageEntry {
   /** Subject slug, e.g. "mathematics" */
@@ -117,6 +118,13 @@ export const topicPages: TopicPageEntry[] = [
     slug: "scale-drawing",
     topicTitle: "Scale Drawing",
     module: scaleDrawingModule,
+  },
+  {
+    subject: "mathematics",
+    subjectName: "Mathematics",
+    slug: "common-solids",
+    topicTitle: "Common Solids",
+    module: commonSolidsModule,
   },
 ];
 
