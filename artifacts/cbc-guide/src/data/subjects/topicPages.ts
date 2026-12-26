@@ -13,6 +13,7 @@ import { geometricalConstructionsModule } from "./mathTopicGeometricalConstructi
 import { coordinatesAndGraphsModule } from "./mathTopicCoordinatesAndGraphs";
 import { scaleDrawingModule } from "./mathTopicScaleDrawing";
 import { commonSolidsModule } from "./mathTopicCommonSolids";
+import { dataRepresentationModule } from "./mathTopicDataRepresentation";
 
 export interface TopicPageEntry {
   /** Subject slug, e.g. "mathematics" */
@@ -125,6 +126,13 @@ export const topicPages: TopicPageEntry[] = [
     slug: "common-solids",
     topicTitle: "Common Solids",
     module: commonSolidsModule,
+  },
+  {
+    subject: "mathematics",
+    subjectName: "Mathematics",
+    slug: "data-representation-and-interpretation",
+    topicTitle: "Data Representation and Interpretation",
+    module: dataRepresentationModule,
   },
 ];
 
