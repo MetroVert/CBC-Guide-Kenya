@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 
-Sitemap: https://cbc-guide-kenya.vercel.app/sitemap.xml
+Sitemap: https://cbc-guide-kenya.pages.dev/sitemap.xml
