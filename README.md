@@ -4,7 +4,7 @@ Developed by MetroVert
 
 A study guide for Kenya's Competency Based Curriculum (CBC), organised by grade, subject and topic.
 
-**Live site:** https://cbc-guide-kenya.vercel.app
+**Live site:** https://cbc-guide-kenya.pages.dev
 
 ## What it is
 
