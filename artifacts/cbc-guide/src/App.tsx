@@ -425,7 +425,7 @@ function SubjectLayout() {
 
 /* ─── Per-page titles and canonical links ───────────────── */
 const SITE_NAME = "CBC Guide Kenya";
-const SITE_URL = "https://cbc-guide-kenya.vercel.app";
+const SITE_URL = "https://cbc-guide-kenya.pages.dev";
 
 function getPageTitle(path: string): string {
   const clean = path.replace(/\/+$/, "") || "/";
