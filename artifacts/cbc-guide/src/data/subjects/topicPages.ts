@@ -1,4 +1,5 @@
 import type { InteractiveLearningModule } from "../../types/subject";
+import { elementsAndCompoundsModule } from "./scienceTopicElementsAndCompounds";
 import { integersModule } from "./mathTopicIntegers";
 import { fractionsModule } from "./mathTopicFractions";
 import { decimalsModule } from "./mathTopicDecimals";
@@ -142,6 +143,13 @@ export const topicPages: TopicPageEntry[] = [
     topicTitle: "Probability",
     module: probabilityModule,
   },
+  {
+    subject: "integrated-science",
+    subjectName: "Integrated Science",
+    slug: "elements-and-compounds",
+    topicTitle: "Elements and Compounds",
+    module: elementsAndCompoundsModule,
+  },  
 ];
 
 export function getTopicPages(subject: string): TopicPageEntry[] {
