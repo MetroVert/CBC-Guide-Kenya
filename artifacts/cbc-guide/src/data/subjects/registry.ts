@@ -1,9 +1,9 @@
 import type { SubjectContent } from "../../types/subject";
 import { mathematicsContent } from "./mathematicsKicd";
+import { integratedScienceContent } from "./integratedScienceKicd";
 import {
   englishContent,
   kiswahiliContent,
-  integratedScienceContent,
   socialStudiesContent,
   creativeArtsContent,
   preTechnicalStudiesContent,
