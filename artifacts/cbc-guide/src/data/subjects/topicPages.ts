@@ -1,5 +1,12 @@
 import type { InteractiveLearningModule } from "../../types/subject";
 import { elementsAndCompoundsModule } from "./scienceTopicElementsAndCompounds";
+import { physicalAndChemicalChangesModule } from "./scienceTopicPhysicalAndChemicalChanges";
+import { classesOfFireModule } from "./scienceTopicClassesOfFire";
+import { theCellModule } from "./scienceTopicTheCell";
+import { movementOfMaterialsModule } from "./scienceTopicMovementOfMaterials";
+import { reproductionInHumanBeingsModule } from "./scienceTopicReproductionInHumanBeings";
+import { transformationOfEnergyModule } from "./scienceTopicTransformationOfEnergy";
+import { pressureModule } from "./scienceTopicPressure";
 import { integersModule } from "./mathTopicIntegers";
 import { fractionsModule } from "./mathTopicFractions";
 import { decimalsModule } from "./mathTopicDecimals";
@@ -149,7 +156,56 @@ export const topicPages: TopicPageEntry[] = [
     slug: "elements-and-compounds",
     topicTitle: "Elements and Compounds",
     module: elementsAndCompoundsModule,
-  },  
+  },
+  {
+    subject: "integrated-science",
+    subjectName: "Integrated Science",
+    slug: "physical-and-chemical-changes",
+    topicTitle: "Physical and Chemical Changes",
+    module: physicalAndChemicalChangesModule,
+  },
+  {
+    subject: "integrated-science",
+    subjectName: "Integrated Science",
+    slug: "classes-of-fire",
+    topicTitle: "Classes of Fire",
+    module: classesOfFireModule,
+  },
+  {
+    subject: "integrated-science",
+    subjectName: "Integrated Science",
+    slug: "the-cell",
+    topicTitle: "The Cell",
+    module: theCellModule,
+  },
+  {
+    subject: "integrated-science",
+    subjectName: "Integrated Science",
+    slug: "movement-of-materials-in-and-out-of-the-cell",
+    topicTitle: "Movement of Materials in and out of the Cell",
+    module: movementOfMaterialsModule,
+  },
+  {
+    subject: "integrated-science",
+    subjectName: "Integrated Science",
+    slug: "reproduction-in-human-beings",
+    topicTitle: "Reproduction in Human Beings",
+    module: reproductionInHumanBeingsModule,
+  },
+  {
+    subject: "integrated-science",
+    subjectName: "Integrated Science",
+    slug: "transformation-of-energy",
+    topicTitle: "Transformation of Energy",
+    module: transformationOfEnergyModule,
+  },
+  {
+    subject: "integrated-science",
+    subjectName: "Integrated Science",
+    slug: "pressure",
+    topicTitle: "Pressure",
+    module: pressureModule,
+  },
 ];
 
 export function getTopicPages(subject: string): TopicPageEntry[] {
